@@ -1,0 +1,3 @@
+Setting,Accuracy,F1,ROC_AUC
+Without SelectKBest,0.8045,0.7445,0.8316
+With SelectKBest,0.7877,0.7324,0.826

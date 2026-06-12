@@ -1,0 +1,2 @@
+Best Params,CV Best F1,Test Accuracy,Test Precision,Test Recall,Test F1,Test ROC_AUC
+"{'model__max_depth': 6, 'model__min_samples_split': 2, 'model__n_estimators': 100}",0.7712,0.8101,0.7397,0.7826,0.7606,0.8388

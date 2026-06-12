@@ -1,0 +1,5 @@
+column,lower_bound,upper_bound,outlier_count,outlier_percent
+Age,-6.6875,64.8125,11,1.23
+SibSp,-1.5,2.5,46,5.16
+Parch,0.0,0.0,213,23.91
+Fare,-26.724,65.6344,116,13.02

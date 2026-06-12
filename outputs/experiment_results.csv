@@ -1,0 +1,9 @@
+Experiment,Missing,Encoding,Scaling,Feature Selection,Model,Accuracy,Precision,Recall,F1,ROC_AUC
+Base,None,None,None,None,Logistic Regression,0.648,0.5625,0.3913,0.4615,0.6742
+Base,None,None,None,None,Random Forest,0.5978,0.4805,0.5362,0.5068,0.6412
+Exp-1,mean,onehot,standard,None,Logistic Regression,0.838,0.803,0.7681,0.7852,0.8764
+Exp-1,mean,onehot,standard,None,Random Forest,0.7989,0.7391,0.7391,0.7391,0.8314
+Exp-2,median,label,minmax,SelectKBest top 13,Logistic Regression,0.7821,0.7273,0.6957,0.7111,0.8518
+Exp-2,median,label,minmax,SelectKBest top 13,Random Forest,0.8045,0.7429,0.7536,0.7482,0.8341
+Exp-3,most_frequent,onehot,robust,SelectKBest top 15,Logistic Regression,0.7933,0.75,0.6957,0.7218,0.8406
+Exp-3,most_frequent,onehot,robust,SelectKBest top 15,Random Forest,0.7877,0.7123,0.7536,0.7324,0.826
